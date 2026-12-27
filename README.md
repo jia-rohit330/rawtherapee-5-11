@@ -62,3 +62,4 @@ Adopt the Neutral profile as your default before you touch anything else. Almost
 Rawtherapee is developed and distributed by its independent team under the GPL, with builds hosted on the project's own site. Windows is a trademark of Microsoft Corporation. Rawtherapee 5 11 is described here as a separate open source application.
 
 <!-- m:d963cb3fb5 -->
+
